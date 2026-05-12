@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Профіль учня літньої школи</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Літня школа програмування</h1>
+            <p>Особистий кабінет учня</p>
+            <div class="theme-switch" id="themeSwitch">
+                <i class="moon">🌙</i>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="profile-section">
+            <div class="profile-info">
+                <div class="card">
+                    <div style="text-align: center;">
+                        <img src="/api/placeholder/150/150" alt="Фото учня" class="profile-image">
+                        <h2 id="studentName">Олексій Петренко</h2>
+                    </div>
+                    
+                    <div class="profile-details">
+                        <h3 class="card-title">Особиста інформація</h3>
+                        <p><strong>Вік:</strong> <span id="studentAge">13</span> років</p>
+                        <p><strong>Клас:</strong> 6-й</p>
+                        <p><strong>Email:</strong> oleksiy@example.com</p>
+                        <p><strong>Телефон:</strong> +380 98 765 4321</p>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <h3 class="card-title">Навички</h3>
+                    <div>
+                        <span class="tag">HTML</span>
+                        <span class="tag">CSS</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">Python</span>
+                        <span class="tag">Робототехніка</span>
+                        <span class="tag">Дизайн</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="profile-stats">
+                <div class="card">
+                    <h3 class="card-title">Прогрес навчання</h3>
+                    
+                    <div class="progress-container">
+                        <div style="display: flex; justify-content: space-between;">
+                            <span>Загальний прогрес</span>
+                            <span id="overallProgress">75%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 75%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="progress-container">
+                        <div style="display: flex; justify-content: space-between;">
+                            <span>Основи веб-розробки</span>
+                            <span>90%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 90%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="progress-container">
+                        <div style="display: flex; justify-content: space-between;">
+                            <span>JavaScript</span>
+                            <span>65%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 65%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="progress-container">
+                        <div style="display: flex; justify-content: space-between;">
+                            <span>Python</span>
+                            <span>80%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 80%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="progress-container">
+                        <div style="display: flex; justify-content: space-between;">
+                            <span>Робототехніка</span>
+                            <span>50%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 50%"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <h3 class="card-title">Досягнення та активність</h3>
+                    <p><strong>Відвідуваність:</strong> 95%</p>
+                    <p><strong>Завершені проекти:</strong> 4 з 6</p>
+                    <p><strong>Середній бал:</strong> 9.2/10</p>
+                    <p><strong>Відзнаки:</strong> Найкращий проект місяця (Червень)</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="tabs">
+                <div class="tab active" data-tab="courses">Мої курси</div>
+                <div class="tab" data-tab="achievements">Досягнення</div>
+                <div class="tab" data-tab="schedule">Розклад</div>
+            </div>
+            
+            <div id="courses" class="tab-content active">
+                <div class="courses">
+                    <div class="course-card">
+                        <img src="/api/placeholder/300/150" alt="Веб-розробка" class="course-image">
+                        <div class="course-content">
+                            <h3 class="course-title">Основи веб-розробки</h3>
+                            <p class="course-description">Вивчення HTML, CSS та основ JavaScript для створення сучасних веб-сторінок.</p>
+                            <div class="course-meta">
+                                <span>Викладач: Олена Іванова</span>
+                                <span>Прогрес: 90%</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="course-card">
+                        <img src="/api/placeholder/300/150" alt="JavaScript" class="course-image">
+                        <div class="course-content">
+                            <h3 class="course-title">Розширений JavaScript</h3>
+                            <p class="course-description">Глибоке вивчення JavaScript, DOM, AJAX та сучасних фреймворків.</p>
+                            <div class="course-meta">
+                                <span>Викладач: Максим Петров</span>
+                                <span>Прогрес: 65%</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="course-card">
+                        <img src="/api/placeholder/300/150" alt="Python" class="course-image">
+                        <div class="course-content">
+                            <h3 class="course-title">Python для початківців</h3>
+                            <p class="course-description">Вивчення основ програмування на Python, алгоритми та структури даних.</p>
+                            <div class="course-meta">
+                                <span>Викладач: Ігор Сидоренко</span>
+                                <span>Прогрес: 80%</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="course-card">
+                        <img src="/api/placeholder/300/150" alt="Робототехніка" class="course-image">
+                        <div class="course-content">
+                            <h3 class="course-title">Основи робототехніки</h3>
+                            <p class="course-description">Вивчення основ робототехніки, програмування мікроконтролерів Arduino.</p>
+                            <div class="course-meta">
+                                <span>Викладач: Наталія Коваль</span>
+                                <span>Прогрес: 50%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="achievements" class="tab-content">
+                <h3>Мої досягнення:</h3>
+                <div style="display: flex; flex-wrap: wrap; margin-top: 1.5rem;">
+                    <div class="badge">
+                        <img src="/api/placeholder/60/60" alt="HTML Майстер">
+                        <div class="badge-title">HTML Майстер</div>
+                    </div>
+                    
+                    <div class="badge">
+                        <img src="/api/placeholder/60/60" alt="CSS Гуру">
+                        <div class="badge-title">CSS Гуру</div>
+                    </div>
+                    
+                    <div class="badge">
+                        <img src="/api/placeholder/60/60" alt="JavaScript Початківець">
+                        <div class="badge-title">JS Початківець</div>
+                    </div>
+                    
+                    <div class="badge">
+                        <img src="/api/placeholder/60/60" alt="Python Ентузіаст">
+                        <div class="badge-title">Python Ентузіаст</div>
+                    </div>
+                    
+                    <div class="badge" style="opacity: 0.5;">
+                        <img src="/api/placeholder/60/60" alt="Розробник ігор">
+                        <div class="badge-title">Розробник ігор</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="schedule" class="tab-content">
+                <h3>Розклад на тиждень:</h3>
+                <table class="calendar" style="margin-top: 1.5rem;">
+                    <thead>
+                        <tr>
+                            <th>Час</th>
+                            <th>Понеділок</th>
+                            <th>Вівторок</th>
+                            <th>Середа</th>
+                            <th>Четвер</th>
+                            <th>П'ятниця</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>9:00 - 10:30</td>
+                            <td class="event">Основи веб-розробки</td>
+                            <td></td>
+                            <td class="event">Основи веб-розробки</td>
+                            <td></td>
+                            <td class="event">Основи веб-розробки</td>
+                        </tr>
+                        <tr>
+                            <td>10:45 - 12:15</td>
+                            <td></td>
+                            <td class="event">Python для початківців</td>
+                            <td></td>
+                            <td class="event">Python для початківців</td>
+                            <td></td>
+                        </tr>
+                        <tr>
+                            <td>13:00 - 14:30</td>
+                            <td class="event">Розширений JavaScript</td>
+                            <td></td>
+                            <td class="event">Розширений JavaScript</td>
+                            <td></td>
+                            <td></td>
+                        </tr>
+                        <tr>
+                            <td>14:45 - 16:15</td>
+                            <td></td>
+                            <td class="event">Основи робототехніки</td>
+                            <td></td>
+                            <td class="event">Основи робототехніки</td>
+                            <td class="event">Проектна робота</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
